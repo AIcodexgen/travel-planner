@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Instructions</title>
+    <style>
+        body { font-family: sans-serif; padding: 40px; line-height: 1.6; max-width: 800px; margin: 0 auto; color: #333; }
+        code { background: #f4f4f4; padding: 2px 5px; border-radius: 3px; font-family: monospace; }
+        .warning { background: #fff3cd; color: #856404; padding: 15px; border-radius: 5px; border: 1px solid #ffeeba; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <h1>Travel Planner - Transport Guide (PHP Version)</h1>
+    
+    <div class="warning">
+        <strong>Important:</strong> This project uses <code>PHP</code> and <code>MySQL</code>. It cannot run directly in this browser preview window because this environment is static.
+    </div>
+
+    <h2>How to Run Locally</h2>
+    <ol>
+        <li><strong>Install a Local Server:</strong> Download and install <a href="https://www.apachefriends.org/" target="_blank">XAMPP</a> or <a href="https://www.wampserver.com/en/" target="_blank">WAMP</a>.</li>
+        <li><strong>Place Files:</strong> Copy all generated files into your server's root directory (e.g., <code>C:\xampp\htdocs\travel-planner</code>).</li>
+        <li><strong>Setup Database:</strong>
+            <ul>
+                <li>Open <strong>phpMyAdmin</strong> (usually at <code>http://localhost/phpmyadmin</code>).</li>
+                <li>Create a new database named <code>travel_planner</code>.</li>
+                <li>Import the <code>sql/transport.sql</code> file provided in this project.</li>
+            </ul>
+        </li>
+        <li><strong>Configure:</strong> Open <code>config.php</code> and verify your database credentials (default is usually user: <code>root</code>, password: empty).</li>
+        <li><strong>Run:</strong> Open your browser and visit <code>http://localhost/travel-planner/index.php</code>.</li>
+    </ol>
+
+    <p><em>The source code for <code>index.php</code>, <code>fetch_transport.php</code>, etc., has been generated and is ready for deployment.</em></p>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

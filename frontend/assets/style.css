@@ -1,0 +1,218 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Container */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+header h1 {
+    color: #2c3e50;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+/* Controls / Form */
+.controls {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+#transportForm {
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-weight: 600;
+    color: #495057;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+select:focus {
+    border-color: #4facfe;
+    outline: none;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(79, 172, 254, 0.4);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+/* Results Grid */
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    min-height: 200px;
+}
+
+/* Transport Card */
+.transport-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f1f3f5;
+}
+
+.transport-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.card-header {
+    padding: 15px 20px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Mode-specific colors */
+.card-header.metro, .card-header.train, .card-header.tram {
+    background-color: #6c5ce7;
+}
+
+.card-header.bus {
+    background-color: #00b894;
+}
+
+.card-header.taxi, .card-header.auto {
+    background-color: #fdcb6e;
+    color: #2d3436;
+}
+
+.card-header.ferry {
+    background-color: #0984e3;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.fare-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    border-bottom: 1px dashed #f1f3f5;
+    padding-bottom: 8px;
+}
+
+.fare-row:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.fare-row span {
+    color: #868e96;
+    font-size: 0.9rem;
+}
+
+.fare-row strong {
+    color: #212529;
+    font-size: 1.1rem;
+}
+
+/* Utilities */
+.loading, .placeholder-text, .no-data, .error {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    color: #adb5bd;
+    font-size: 1.2rem;
+    background: white;
+    border-radius: 12px;
+    border: 2px dashed #dee2e6;
+}
+
+.error {
+    color: #e74c3c;
+    border-color: #fab1a0;
+    background-color: #fff5f5;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    #transportForm {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+}
